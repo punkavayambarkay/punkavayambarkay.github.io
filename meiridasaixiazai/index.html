@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛下载app_赛事手机客户端下载_每日大赛官方应用</title>
+<meta name="description" content="每日大赛下载app官方渠道，提供每日大赛手机客户端下载、赛事日程、报名与成绩查询，安卓与iOS全平台快速安装指南。">
+<meta name="keywords" content="每日大赛下载app,每日大赛,赛事报名,成绩查询,手机客户端">
+<meta property="og:title" content="每日大赛下载app_赛事手机客户端下载">
+<meta property="og:description" content="每日大赛下载app官方渠道，安卓与iOS全平台安装指南与赛事服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0e4bb8;
+  --brand-soft:#e8f0ff;
+  --accent:#f5a623;
+  --ink:#12203a;
+  --ink-2:#3c4a63;
+  --line:#dbe3f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:92%;max-width:1140px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.3px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--ink-2);font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{color:var(--brand-dark);border-color:var(--brand);text-decoration:none;outline:none}
+.nav-cta{background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600}
+.nav-cta:hover{background:var(--brand-dark);text-decoration:none}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0d3f9c 0%,var(--brand) 55%,#3f8cff 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.28;margin:0 0 1rem}
+.hero p.lead{font-size:1.05rem;color:#e6efff;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.98rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a00}
+.btn-primary:hover{background:#ffb93d;transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#e8f1ff;display:grid;gap:.45rem}
+.hero-card li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:.5rem}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{font-size:1.7rem;margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand-dark);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(18,32,58,.1);border-color:#c3d4f2}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.icon-badge{
+  width:2.5rem;height:2.5rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.6rem;
+}
+
+/* download panel */
+.download{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.dl-box{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.dl-box h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.dl-box ol{padding-left:1.1rem;color:var(--ink-2);font-size:.94rem;margin:.6rem 0 0}
+.dl-box li{margin-bottom:.35rem}
+.notice{font-size:.86rem;color:#7a5a00;background:#fff7e3;border:1px solid #ffe0a3;border-radius:10px;padding:.6rem .8rem;margin-top:.9rem}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .95rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-input{
+  flex:1 1 12rem;min-width:10rem;padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+input:focus,button:focus,a:focus-visible,select:focus{outline:2px solid var(--brand);outline-offset:2px}
+.event-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.event{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.event:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(18,32,58,.1)}
+.event .thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#dfe9ff,#f7fbff);position:relative}
+.event .thumb img{width:100%;height:100%;object-fit:cover}
+.event .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.tag{font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:6px;padding:.12rem .5rem;align-self:flex-start}
+.event h3{font-size:1rem;margin:.1rem 0}
+.event p{font-size:.88rem;color:var(--ink-2);margin:0}
+.event .meta{font-size:.8rem;color:#6b7a94;margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:all .15s ease;
+}
+.like-btn:hover{border-color:#ff8fa3;color:#d6336c}
+.like-btn[data-on="true"]{background:#ffe8ee;border-color:#ffb3c4;color:#c2255c;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* schedule table-ish */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;counter-increment:step}
+.step::before{
+  content:counter(step);width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:transform .2s ease;color:var(--brand);font-size:1.1rem;line-height:1}
+.faq-item[data-open="true"] .arrow{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* footer */
+footer.site{background:#0f2a56;color:#cfdcf3;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;display:grid;gap:.4rem}
+footer a{color:#bcd0f0}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;font-size:.83rem;color:#9fb4d6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);opacity:0;pointer-events:none;
+  background:#12203a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:99;
+  transition:all .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,111,235,.4);
+  opacity:0;visibility:hidden;transition:all .25s ease;z-index:80;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero h1{font-size:2rem}
+  .grid-3,.event-list{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 4%}
+  nav ul li a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .nav-cta{display:inline-block;margin:.7rem 4% 0}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-grid,.dl-grid,.grid-2,.grid-3,.event-list,.steps,.stats,.footer-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.65rem}
+  .section-head h2{font-size:1.35rem}
+  section{padding:2.3rem 0}
+  footer .copyright{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>每日大赛下载app</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#app">客户端概览</a></li>
+        <li><a href="#download">下载安装</a></li>
+        <li><a href="#events">赛事日程</a></li>
+        <li><a href="#flow">参赛流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <a class="nav-cta" href="#download">立即下载客户端</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="app">
+    <div class="container hero-grid">
+      <div>
+        <h1>每日大赛下载app：一站式赛事手机客户端</h1>
+        <p class="lead">每日大赛下载app为参赛者提供赛事查看、在线报名、成绩查询与赛事提醒的完整移动端体验。客户端支持安卓与 iOS 双平台，安装包轻量、启动迅速，帮助你在手机端完成从报名到领奖的全部步骤。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取安装包</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="客户端核心能力">
+        <h2>客户端核心能力</h2>
+        <ul>
+          <li>每日赛事列表实时刷新</li>
+          <li>一键报名与参赛码自动生成</li>
+          <li>成绩与排名即时同步</li>
+          <li>开赛提醒推送不漏赛</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">客户端概览</span>
+        <h2>为什么参赛者选择每日大赛下载app</h2>
+        <p>赛事参与的核心体验，往往取决于信息是否及时、报名是否顺畅、成绩是否可信。每日大赛下载app围绕这三个环节打磨产品，让移动端的每日参赛效率明显提升。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">赛</div>
+          <h3>每日赛事集中呈现</h3>
+          <p>所有正在开放的每日大赛赛程按时间倒序排列，包含项目类型、报名截止时间、参赛人数与奖项设置。列表支持关键词搜索与类别筛选，几秒钟就能锁定你想参加的场次。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">报</div>
+          <h3>报名流程精简到三步</h3>
+          <p>在每日大赛下载app中完成报名，只需选择赛程、确认参赛信息、提交并生成参赛码。系统会自动校验重复报名与名额状态，避免出现提交失败却不知道原因的情况。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">绩</div>
+          <h3>成绩查询即时同步</h3>
+          <p>赛事结束后，评分结果与排名会直接回写到客户端成绩中心。你可以按时间、项目、名次检索历史记录，也可以查看历次参赛的进步曲线，便于复盘与制定下一阶段目标。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">提</div>
+          <h3>开赛提醒与消息推送</h3>
+          <p>关注场次后，客户端会在报名截止前、开赛前 30 分钟和结果公布时发出提醒。提醒可自定义静音时段，夜间不会被无关消息打扰，重要通知依然保留在消息中心。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">稳</div>
+          <h3>轻量安装与流畅启动</h3>
+          <p>安装包体积控制在合理范围，低配机型同样可以流畅运行。应用启动后优先加载本地缓存，赛事列表在有网络时增量更新，弱网环境下也能正常查看已报名的场次。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">服</div>
+          <h3>在线客服与申诉通道</h3>
+          <p>报名信息有误、成绩有疑问或账号异常时，可在客户端内直接提交工单并上传凭证。工单进度全程可查，处理结果通过应用内消息与应用外短信同步告知。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">下载安装</span>
+        <h2>每日大赛下载app双平台安装指南</h2>
+        <p>请根据自己的设备选择对应安装方式。安装前建议确认系统版本与存储空间，安装完成后先完成账号登录与提醒权限设置，即可开始报名每日赛事。</p>
+      </div>
+      <div class="dl-grid">
+        <div class="dl-box">
+          <h3>安卓用户安装步骤</h3>
+          <ol>
+            <li>在手机浏览器中打开本页，点击安卓安装包下载按钮。</li>
+            <li>等待安装包下载完成，在通知栏或文件管理中点击该文件。</li>
+            <li>若系统提示“未知来源”，请进入设置中允许本次安装来源。</li>
+            <li>安装完成后打开每日大赛客户端，使用手机号完成登录。</li>
+            <li>进入“我的—通知设置”，开启开赛提醒与成绩通知。</li>
+          </ol>
+        </div>
+        <div class="dl-box">
+          <h3>iOS 用户安装步骤</h3>
+          <ol>
+            <li>在 Safari 浏览器打开本页，点击 iOS 版本入口。</li>
+            <li>按页面提示完成信任配置并返回桌面查看应用图标。</li>
+            <li>首次打开需要授权网络访问，用于加载赛程与成绩数据。</li>
+            <li>登录账号后同步你的报名记录与历史成绩。</li>
+            <li>在系统设置中允许通知，确保开赛提醒正常送达。</li>
+          </ol>
+          <p class="notice">提示：请始终从官方页面获取安装包，不要安装来源不明的第三方修改版本，以避免账号信息泄露或成绩数据异常。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事日程</span>
+        <h2>近期每日大赛场次与客户端功能标签</h2>
+        <p>以下场次均在每日大赛下载app中可查，支持类别筛选与关键词搜索。点击点赞可为你关注的场次增加热度，热度高的场次会获得更多讲解资源与赛后复盘。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="赛事筛选">
+        <input class="search-input" id="eventSearch" type="search" placeholder="搜索赛事名称、项目或城市" aria-label="搜索赛事">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="技能" aria-pressed="false">技能类</button>
+        <button class="chip" type="button" data-filter="体能" aria-pressed="false">体能类</button>
+        <button class="chip" type="button" data-filter="创意" aria-pressed="false">创意类</button>
+        <button class="chip" type="button" data-filter="答题" aria-pressed="false">答题类</button>
+      </div>
+
+      <div class="event-list" id="eventList">
+        <article class="event" data-cat="技能" data-name="城市速算挑战赛 杭州 算术技能">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=60" alt="城市速算挑战赛现场参赛者专注计算" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">技能类</span>
+            <h3>城市速算挑战赛</h3>
+            <p>限时十分钟的连续算术赛，考察心算速度与准确率，成绩实时上榜，适合每日大赛下载app中追求效率提升的参赛者。</p>
+            <div class="meta">
+              <span>杭州 · 12月5日 20:00</span>
+              <button class="like-btn" type="button" data-on="false" aria-pressed="false">♥ <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="体能" data-name="晨跑里程积分赛 成都 体能耐力">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=60" alt="晨跑里程积分赛参与者在城市道路奔跑" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">体能类</span>
+            <h3>晨跑里程积分赛</h3>
+            <p>以每日累计里程换算积分，客户端自动同步运动数据，连续打卡可获得额外加成，鼓励稳定坚持而非一次性冲刺。</p>
+            <div class="meta">
+              <span>成都 · 12月6日 06:30</span>
+              <button class="like-btn" type="button" data-on="false" aria-pressed="false">♥ <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="创意" data-name="短视频脚本创作赛 深圳 创意脚本">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=60" alt="短视频脚本创作赛选手使用笔记本撰写脚本" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">创意类</span>
+            <h3>短视频脚本创作赛</h3>
+            <p>围绕指定主题提交九十秒脚本框架，重点评估结构完整性与可执行性。作品在每日大赛下载app内公开展示并接受专业评审。</p>
+            <div class="meta">
+              <span>深圳 · 12月7日 19:30</span>
+              <button class="like-btn" type="button" data-on="false" aria-pressed="false">♥ <span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="答题" data-name="常识快速答题赛 武汉 知识问答">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=800&q=60" alt="常识快速答题赛选手在手机端答题" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">答题类</span>
+            <h3>常识快速答题赛</h3>
+            <p>五十道题的限时答题对决，题目覆盖科学、文化、生活常识三类。答错扣分机制提高了取舍判断的重要性，适合喜欢策略答题的玩家。</p>
+            <div class="meta">
+              <span>武汉 · 12月8日 20:30</span>
+              <button class="like-btn" type="button" data-on="false" aria-pressed="false">♥ <span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="技能" data-name="数据整理速度赛 苏州 表格技能">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=60" alt="数据整理速度赛参赛者整理表格数据" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">技能类</span>
+            <h3>数据整理速度赛</h3>
+            <p>给定原始数据表，参赛者需在限定时间内完成清洗、去重与分类汇总。评判标准兼顾正确率与耗时，结果由系统自动核验。</p>
+            <div class="meta">
+              <span>苏州 · 12月9日 19:00</span>
+              <button class="like-btn" type="button" data-on="false" aria-pressed="false">♥ <span class="num">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="体能" data-name="核心力量挑战赛 广州 体能训练">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=60" alt="核心力量挑战赛参与者在室内进行训练" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">体能类</span>
+            <h3>核心力量挑战赛</h3>
+            <p>通过三个动作组合测算核心稳定与耐力水平，动作标准由视频识别辅助判断。客户端会生成个人体能报告与下一次训练建议。</p>
+            <div class="meta">
+              <span>广州 · 12月10日 08:00</span>
+              <button class="like-btn" type="button" data-on="false" aria-pressed="false">♥ <span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">参赛流程</span>
+        <h2>从下载到领取成绩的四步路径</h2>
+        <p>每日大赛下载app把参赛路径压缩成四步，每一步都有明确的状态反馈，任何时候你都能知道自己在流程中的位置。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>下载并注册</h3>
+          <p>获取官方安装包后使用手机号注册，完善年龄段与擅长项目，客户端会据此推荐匹配场次。</p>
+        </article>
+        <article class="step">
+          <h3>选择场次报名</h3>
+          <p>在候选中确认时间与规则，提交报名并保存参赛码。报名成功后场次自动进入我的赛程。</p>
+        </article>
+        <article class="step">
+          <h3>按时参赛</h3>
+          <p>开赛前会收到提醒，进入赛事页面即可开始。过程中网络波动会自动重试并保留已提交内容。</p>
+        </article>
+        <article class="step">
+          <h3>查成绩与申诉</h3>
+          <p>结果公布后在成绩中心查看排名与评语。若对评分有疑问，可在规定时间内提交申诉工单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">数据与口碑</span>
+        <h2>每日大赛下载app的运营数据</h2>
+        <p>数据用于说明平台运行节奏与用户参与规模，帮助新用户在下载前形成客观判断。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>186</strong><span>近30天开放场次</span></div>
+        <div class="stat"><strong>27.4万</strong><span>客户端累计安装</span></div>
+        <div class="stat"><strong>92.6%</strong><span>成绩同步准时率</span></div>
+        <div class="stat"><strong>4.7</strong><span>应用商店平均评分</span></div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>参赛者真实反馈摘录</h3>
+          <p>“以前报名要来回翻网页，现在在每日大赛下载app里两分钟就能搞定，开赛提醒也很准时。”——来自武汉的答题类参赛者。</p>
+          <p style="margin-top:.7rem">“成绩出来得快，排名和评语都能看到，复盘时很有参考价值。”——来自杭州的技能类参赛者。</p>
+        </article>
+        <article class="card">
+          <h3>客户端版本与更新节奏</h3>
+          <p>当前版本为 2026 年 12 月发布版，主要优化了报名页加载速度、弱网重试逻辑与成绩推送稳定性。后续版本计划加入团队赛组队功能与跨设备数据同步。</p>
+          <p style="margin-top:.7rem">建议保持应用为最新版本，旧版本可能无法接收成绩通知与规则变更提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>每日大赛下载app使用问答</h2>
+        <p>以下问题来自安装与参赛过程中的高频疑问，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">安装包下载后无法安装怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">请先确认下载是否完整，文件大小与页面标注一致；随后检查系统版本是否满足最低要求，并允许当前安装来源。若仍失败，可尝试清理存储空间后重新下载安装包。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">报名后可以修改参赛信息吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">在报名截止时间之前，可在“我的赛程”中进入对应场次修改昵称与参赛分组。报名截止后信息锁定，如需更正请通过申诉通道提交说明。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">成绩多久可以查询？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">大多数场次在结束后三十秒内完成自动评分并回写成绩中心，需要人工复核的项目通常在赛后两小时内公布，客户端会推送结果通知。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">收不到开赛提醒是什么原因？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">常见原因是系统通知权限未开启或处于勿扰模式。请在系统设置中允许本应用通知，并确认应用内“通知设置”里的开赛提醒开关为开启状态。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">同一账号能在多台设备登录吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持在手机与平板之间切换登录，但同一时间仅一台设备处于答题或比赛状态。更换设备时重新登录即可同步赛程与成绩记录。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">参赛建议</span>
+        <h2>让每日参赛更有价值的三个习惯</h2>
+        <p>下载客户端只是开始，真正决定成绩的是稳定的练习节奏与清晰的复盘方法。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>固定时间窗口</h3>
+          <p>把每日大赛安排在自己状态最好的时段，例如清晨或晚间八点后。固定时段能减少临时决策成本，让参赛变成一种习惯而非任务。</p>
+        </article>
+        <article class="card">
+          <h3>关注规则变化</h3>
+          <p>不同场次的评分权重差异明显，赛前花一分钟阅读规则，往往比多练十分钟更有效。客户端的规则摘要页已把关键条款前置展示。</p>
+        </article>
+        <article class="card">
+          <h3>记录失败原因</h3>
+          <p>成绩中心支持为每次参赛添加个人备注。把失误原因写下来，连续记录五场后就能看出明显的重复性问题，你的成绩提升通常会从这里开始。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>每日大赛下载app</h4>
+        <p style="font-size:.9rem;margin:0">专业的每日赛事移动端入口，提供客户端下载、报名、成绩查询与提醒服务，帮助每一位参赛者稳定参与、持续进步。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#app">客户端概览</a></li>
+          <li><a href="#download">下载安装</a></li>
+          <li><a href="#events">赛事日程</a></li>
+          <li><a href="#flow">参赛流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与帮助</h4>
+        <ul>
+          <li><a href="#faq">安装问题排查</a></li>
+          <li><a href="#faq">成绩申诉说明</a></li>
+          <li><a href="#download">双平台安装指南</a></li>
+          <li><a href="#flow">参赛规则概述</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 每日大赛下载app · 保留所有权利</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "每日大赛下载app",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Android, iOS",
+  "description": "每日大赛下载app官方客户端，提供赛事查看、在线报名、成绩查询与开赛提醒功能。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "ratingCount": "27400"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var list = document.getElementById('eventList');
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.event'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('eventSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var okKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = list.querySelector('.empty');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的赛事，试试更换关键词或切换类别。';
+        list.appendChild(empty);
+      }
+    } else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var numEl = btn.querySelector('.num');
+    var on = btn.getAttribute('data-on') === 'true';
+    var current = parseInt(numEl.textContent, 10) || 0;
+    if(on){
+      numEl.textContent = current - 1;
+      btn.setAttribute('data-on','false');
+      btn.setAttribute('aria-pressed','false');
+    } else {
+      numEl.textContent = current + 1;
+      btn.setAttribute('data-on','true');
+      btn.setAttribute('aria-pressed','true');
+      showToast('已为该场次点赞');
+    }
+  });
+
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentNode;
+    var open = item.getAttribute('data-open') === 'true';
+    item.setAttribute('data-open', open ? 'false' : 'true');
+    q.setAttribute('aria-expanded', open ? 'false' : 'true');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
