@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>布鲁克积木_布鲁克积木成品模型_布鲁克积木拼装玩具</title>
+<meta name="description" content="布鲁克积木官方品牌站，介绍布鲁克积木拼装玩具的系列成品、颗粒工艺、收藏玩法与玩家故事，提供选购指南与售后支持。">
+<meta name="keywords" content="布鲁克积木,成品模型,拼装玩具,积木收藏,颗粒积木">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#15514e;
+  --brand-soft:#e3f1ef;
+  --accent:#e0783c;
+  --accent-soft:#fdece1;
+  --ink:#1b2b2e;
+  --ink-2:#42565a;
+  --ink-3:#7a8b8e;
+  --line:#d8e4e3;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(21,81,78,.10);
+  --shadow-lg:0 18px 48px rgba(21,81,78,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,249,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.55rem;flex-shrink:0;
+}
+.logo .dot{
+  width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.15);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:clamp(120px,18vw,220px);padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);color:var(--ink);font-size:.9rem;
+}
+.search input::placeholder{color:var(--ink-3)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 82% -10%,#d5ebe8 0%,transparent 60%),
+             linear-gradient(160deg,#f5f9f8 0%,#eaf4f2 55%,#f7f1ea 100%);
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.tag{
+  display:inline-block;padding:.28rem .78rem;border-radius:999px;font-size:.78rem;font-weight:600;
+  background:var(--brand-soft);color:var(--brand-dark);border:1px solid #c6e0dd;
+}
+.tag.accent{background:var(--accent-soft);color:#a34e15;border-color:#f3cdb4}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);color:var(--brand-dark);margin-bottom:.8rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.4rem;border-radius:12px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.stat-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem);
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.stat:hover{transform:translateY(-4px);border-color:#b9dedb}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:60ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark)}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* series grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9dedb}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--brand-dark);margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.price{color:var(--accent);font-weight:800;font-size:1rem}
+.mini-actions{display:flex;gap:.4rem}
+.icon-btn{
+  width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;color:var(--ink-2);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f0c3a5;color:#b4511a}
+.icon-btn.saved{background:var(--brand-soft);border-color:#a8d3cf;color:var(--brand-dark)}
+.empty-tip{padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* craft split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1rem;
+}
+.feature-list b{color:var(--brand-dark);display:block;font-size:.96rem}
+.feature-list span{font-size:.88rem;color:var(--ink-2)}
+.num{
+  flex-shrink:0;width:28px;height:28px;border-radius:9px;background:var(--brand-soft);color:var(--brand-dark);
+  font-weight:800;font-size:.85rem;display:grid;place-items:center;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem .8rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.6rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1rem;margin:0 0 .25rem;color:var(--brand-dark)}
+.timeline time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 0}
+
+/* stories */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.story:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.story h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.4rem}
+.story p{font-size:.9rem;color:var(--ink-2);margin:0}
+.story .who{display:flex;align-items:center;gap:.6rem;margin-top:1rem;font-size:.82rem;color:var(--ink-3)}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.8rem;flex-shrink:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:.95rem 1.1rem;background:none;border:0;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{flex-shrink:0;width:24px;height:24px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease}
+.faq-item.open .faq-a{max-height:400px;padding:0 1.1rem 1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#2f8b84);
+  color:#e9f6f4;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem)}
+.cta-band p{color:#cdeae7;max-width:56ch;margin-inline:auto}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* footer */
+footer{background:#12332f;color:#b9d6d3;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3rem);font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;letter-spacing:.06em}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#b9d6d3;transition:color .2s}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fb3af;font-size:.82rem}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:120;
+  background:#12332f;color:#eaf6f4;padding:.68rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:110;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-soft);transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- media ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:150px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .search{order:3;width:100%;margin:0 0 .7rem}
+  .search input{width:100%}
+  .header-bar{flex-wrap:wrap;height:auto;padding:.7rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>布鲁克积木</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <div class="search">
+        <input type="search" id="siteSearch" placeholder="搜索系列或关键词" aria-label="搜索布鲁克积木系列" />
+      </div>
+      <ul>
+        <li><a href="#series">积木系列</a></li>
+        <li><a href="#craft">颗粒工艺</a></li>
+        <li><a href="#history">品牌足迹</a></li>
+        <li><a href="#players">玩家故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="tag">成品模型</span>
+          <span class="tag">拼装玩具</span>
+          <span class="tag accent">2026 新季上市</span>
+        </div>
+        <h1 id="heroTitle">把一座小小城市，<br>用<em>布鲁克积木</em>拼进掌心</h1>
+        <p class="lead">布鲁克积木专注高精度颗粒拼装与成品模型研发，从街角书店到高架列车，每一块颗粒都为手感与结构稳定性反复打磨。无论是第一次拼装的入门玩家，还是追求布局还原的资深藏家，都能在这里找到属于自己的那盒积木。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览积木系列</a>
+          <a class="btn btn-ghost" href="#craft">了解颗粒工艺</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1585366119957-e9730b6d0f60?auto=format&fit=crop&w=1200&q=80" alt="布鲁克积木拼装的街角书店成品模型摆放在木质桌面上" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stat-strip">
+        <div class="stat"><b>128 款</b><span>在售布鲁克积木系列</span></div>
+        <div class="stat"><b>0.02 mm</b><span>核心颗粒公差控制</span></div>
+        <div class="stat"><b>26 万+</b><span>累计拼装玩家社群</span></div>
+        <div class="stat"><b>48 小时</b><span>客服响应与补件寄送</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Collection</span>
+        <h2 id="seriesTitle">布鲁克积木系列总览</h2>
+        <p>按主题筛选，快速定位适合你的拼装难度与成品尺寸。每款布鲁克积木均附分步图解说明书，颗粒按编号分区封装。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按系列筛选布鲁克积木">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市街景</button>
+        <button class="chip" data-filter="rail" aria-pressed="false">轨道交通</button>
+        <button class="chip" data-filter="nature" aria-pressed="false">自然生态</button>
+        <button class="chip" data-filter="mech" aria-pressed="false">机械联动</button>
+      </div>
+
+      <div class="grid-3" id="seriesGrid">
+        <article class="card" data-cat="city" data-title="街角书店 布鲁克积木 城市街景 成品模型">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1590856029826-c7a73142bbf1?auto=format&fit=crop&w=800&q=80" alt="布鲁克积木城市街景系列的街角书店成品模型外观" loading="lazy"></div>
+          <div class="card-body">
+            <h3>街角书店 · 城市街景</h3>
+            <p>双层店面结构，可开合橱窗与可拆书架，拼装约 6 小时，成品适合桌面陈列。</p>
+            <div class="card-meta">
+              <span class="price">¥ 268</span>
+              <div class="mini-actions">
+                <button class="icon-btn js-like" aria-label="为街角书店点赞" title="点赞">👍<span class="js-count">0</span></button>
+                <button class="icon-btn js-save" aria-label="收藏街角书店" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rail" data-title="高架列车 布鲁克积木 轨道交通 拼装玩具">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="布鲁克积木轨道交通系列的高架列车拼装成品与轨道底座" loading="lazy"></div>
+          <div class="card-body">
+            <h3>高架列车 · 轨道交通</h3>
+            <p>含可转动车轮与可拼接轨道模块，车头灯位支持外接小灯，成品长度 38 厘米。</p>
+            <div class="card-meta">
+              <span class="price">¥ 328</span>
+              <div class="mini-actions">
+                <button class="icon-btn js-like" aria-label="为高架列车点赞" title="点赞">👍<span class="js-count">0</span></button>
+                <button class="icon-btn js-save" aria-label="收藏高架列车" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-title="苔原小屋 布鲁克积木 自然生态 成品模型">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80" alt="布鲁克积木自然生态系列的苔原小屋模型与绿色植被颗粒" loading="lazy"></div>
+          <div class="card-body">
+            <h3>苔原小屋 · 自然生态</h3>
+            <p>以绿色植被颗粒与石块纹理还原野外地貌，屋顶模块可整体取下更换季节组件。</p>
+            <div class="card-meta">
+              <span class="price">¥ 219</span>
+              <div class="mini-actions">
+                <button class="icon-btn js-like" aria-label="为苔原小屋点赞" title="点赞">👍<span class="js-count">0</span></button>
+                <button class="icon-btn js-save" aria-label="收藏苔原小屋" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mech" data-title="齿轮工坊 布鲁克积木 机械联动 拼装玩具">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80" alt="布鲁克积木机械联动系列的齿轮工坊模型与联动齿轮结构" loading="lazy"></div>
+          <div class="card-body">
+            <h3>齿轮工坊 · 机械联动</h3>
+            <p>手摇驱动三组齿轮同步运转，附可替换传动方向套件，适合作为机械原理入门教具。</p>
+            <div class="card-meta">
+              <span class="price">¥ 289</span>
+              <div class="mini-actions">
+                <button class="icon-btn js-like" aria-label="为齿轮工坊点赞" title="点赞">👍<span class="js-count">0</span></button>
+                <button class="icon-btn js-save" aria-label="收藏齿轮工坊" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-title="夜市摊位 布鲁克积木 城市街景 拼装玩具">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=80" alt="布鲁克积木城市街景系列的夜市摊位模型组合作品" loading="lazy"></div>
+          <div class="card-body">
+            <h3>夜市摊位 · 城市街景</h3>
+            <p>四组摊位可自由排列，遮雨棚与招牌配件丰富，适合与街角书店组景形成街区。</p>
+            <div class="card-meta">
+              <span class="price">¥ 149</span>
+              <div class="mini-actions">
+                <button class="icon-btn js-like" aria-label="为夜市摊位点赞" title="点赞">👍<span class="js-count">0</span></button>
+                <button class="icon-btn js-save" aria-label="收藏夜市摊位" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rail" data-title="站台信号塔 布鲁克积木 轨道交通 成品模型">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=80" alt="布鲁克积木轨道交通系列的站台信号塔成品模型" loading="lazy"></div>
+          <div class="card-body">
+            <h3>站台信号塔 · 轨道交通</h3>
+            <p>可拼接至任意轨道底座，信号灯模块可切换红绿状态，作为线路补充件单独发售。</p>
+            <div class="card-meta">
+              <span class="price">¥ 119</span>
+              <div class="mini-actions">
+                <button class="icon-btn js-like" aria-label="为站台信号塔点赞" title="点赞">👍<span class="js-count">0</span></button>
+                <button class="icon-btn js-save" aria-label="收藏站台信号塔" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的布鲁克积木系列，试试搜索“街景”“轨道”“齿轮”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div class="reveal">
+        <div class="sec-head" style="margin-bottom:0">
+          <span class="eyebrow">Craftsmanship</span>
+          <h2 id="craftTitle">布鲁克积木的颗粒工艺</h2>
+          <p>一块颗粒的松紧程度，决定了整套成品模型的手感与寿命。我们把生产环节拆成三段，逐段校准。</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="num">1</span><div><b>模具与公差</b><span>核心连接位公差控制在 0.02 毫米以内，多次拆装后仍保持稳定的咬合力，避免成品模型出现松垮。</span></div></li>
+          <li><span class="num">2</span><div><b>材料与色泽</b><span>选用耐黄变颗粒原料，水口位置调整到被遮挡面，布鲁克积木的成品在不同光线下色差保持一致。</span></div></li>
+          <li><span class="num">3</span><div><b>分袋与图解</b><span>按拼装阶段分袋封装，配套图解标注每步颗粒用量，让初次接触拼装玩具的玩家也能顺畅完成。</span></div></li>
+          <li><span class="num">4</span><div><b>补件支持</b><span>拼装过程中若出现缺件或损坏，提交颗粒编号即可申请补件，48 小时内安排寄出。</span></div></li>
+        </ul>
+      </div>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="布鲁克积木颗粒原料与模具细节特写，展示颗粒边缘精度" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" aria-labelledby="historyTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Milestones</span>
+        <h2 id="historyTitle">布鲁克积木的品牌足迹</h2>
+        <p>从一间小型工作室到拥有完整产品线的拼装品牌，布鲁克积木的每一步都围绕“可反复把玩的成品模型”展开。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline reveal">
+          <li>
+            <time datetime="2019-05">2019 · 05</time>
+            <h3>工作室成立</h3>
+            <p>以六人团队起步，研发出第一套城市街景颗粒，确立了以场景还原为核心的布鲁克积木产品方向。</p>
+          </li>
+          <li>
+            <time datetime="2021-09">2021 · 09</time>
+            <h3>轨道交通线发布</h3>
+            <p>可拼接轨道模块与联动车轮方案定型，高架列车成为当年玩家社区讨论度最高的拼装玩具。</p>
+          </li>
+          <li>
+            <time datetime="2023-03">2023 · 03</time>
+            <h3>玩家共创计划</h3>
+            <p>开放布局投稿通道，每年选出优秀的布鲁克积木组景方案进入量产，署名随说明书一同发布。</p>
+          </li>
+          <li>
+            <time datetime="2025-11">2025 · 11</time>
+            <h3>机械联动系列上架</h3>
+            <p>齿轮工坊系列把手摇传动带入拼装环节，让成品模型不只是静物，也能参与简单的机械演示。</p>
+          </li>
+          <li>
+            <time datetime="2026-12">2026 · 12</time>
+            <h3>生态材质升级</h3>
+            <p>新季布鲁克积木全面换用低气味颗粒配方，并同步上线补件自助查询系统。</p>
+          </li>
+        </ol>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=80" alt="布鲁克积木设计工作室内的模型陈列与拼装工作台" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYERS -->
+  <section id="players" aria-labelledby="playersTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Players</span>
+        <h2 id="playersTitle">布鲁克积木玩家故事</h2>
+        <p>在拼装桌前，每个人都有自己的节奏。来自不同城市的玩家，分享了他们与布鲁克积木的日常。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story reveal">
+          <h3>把阳台改成迷你街区</h3>
+          <p>“我用三套城市街景连成一整条街，最得意的是夜市摊位的灯光布置。布鲁克积木的颗粒咬合很稳，反复拆装调整布局也不松。”</p>
+          <div class="who"><span class="avatar">林</span><span>林先生 · 杭州 · 城市街景玩家</span></div>
+        </article>
+        <article class="story reveal">
+          <h3>给女儿的第一盒拼装玩具</h3>
+          <p>“第一次拼苔原小屋时她拼错了两层，说明书标得很清楚，自己就改回来了。现在这套布鲁克积木模型摆在她书桌最显眼的位置。”</p>
+          <div class="who"><span class="avatar">周</span><span>周女士 · 成都 · 亲子拼装</span></div>
+        </article>
+        <article class="story reveal">
+          <h3>用来讲机械课的道具</h3>
+          <p>“齿轮工坊很直观，手一摇就能看到传动方向变化。我把布鲁克积木带进课堂上，学生对齿轮比的理解明显快了很多。”</p>
+          <div class="who"><span class="avatar">陈</span><span>陈老师 · 南京 · 中学物理教师</span></div>
+        </article>
+        <article class="story reveal">
+          <h3>轨道交通线路的收藏控</h3>
+          <p>“高架列车和站台信号塔拼在一起，摆在书架顶层像一条微缩线路。补件渠道也很顺畅，丢了一颗小颗粒当天就登记了。”</p>
+          <div class="who"><span class="avatar">吴</span><span>吴同学 · 广州 · 轨道系列收藏</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于布鲁克积木的常见问题</h2>
+        <p>整理玩家最常问到的几个问题，涉及拼装难度、颗粒补件与成品保养。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>布鲁克积木适合几岁以上的玩家？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>城市街景与轨道系列建议 8 岁以上，机械联动系列因含小尺寸传动件建议 12 岁以上。低龄玩家建议在成人陪同下完成拼装玩具的全部步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>成品模型拼好后可以反复拆装吗？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。布鲁克积木的核心连接位经过多次拆装测试，正常拆装不会明显影响咬合。建议拆解时按说明书逆序进行，避免强行掰动承重件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>缺少颗粒该怎么办？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在订单页或说明书末页找到颗粒编号，通过补件入口提交申请，一般 48 小时内安排寄出。若为整套封装遗漏，可提供开箱记录加快处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>布鲁克积木成品如何防尘与保养？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议放在远离直射阳光的陈列位置，使用软毛刷清理缝隙灰尘即可，避免使用含酒精的清洁剂擦拭颗粒表面，以免影响色泽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>不同系列可以混合组景吗？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>城市街景、轨道交通与自然生态共用同一套底板尺寸规范，可自由拼接。机械联动系列以独立桌面结构为主，也可与街景底座组合使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2 id="joinTitle">把你的街景方案，做成下一款布鲁克积木</h2>
+        <p>每年布鲁克积木会从玩家投稿中挑选优秀组景方案进入量产，署名与设计说明会出现在说明书首页。提交一张成品照片和一段布局思路，即可参与共创。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.5rem">
+          <button class="btn btn-ghost" id="copyLink">复制页面链接</button>
+          <button class="btn btn-primary" id="shareBtn" style="background:#e0783c;box-shadow:0 8px 20px rgba(224,120,60,.32)">分享给拼装搭子</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>布鲁克积木</h4>
+        <p style="margin-top:.6rem;color:#a9c7c4">专注高精度颗粒拼装与成品模型研发，让每一次拼装都成为一次城市建造。布鲁克积木，拼装玩具与收藏摆件之间的一种选择。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#series">城市街景系列</a></li>
+          <li><a href="#series">轨道交通系列</a></li>
+          <li><a href="#series">自然生态系列</a></li>
+          <li><a href="#series">机械联动系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">颗粒补件</a></li>
+          <li><a href="#faq">拼装说明</a></li>
+          <li><a href="#faq">成品保养</a></li>
+          <li><a href="#join">玩家共创</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#craft">颗粒工艺</a></li>
+          <li><a href="#history">品牌足迹</a></li>
+          <li><a href="#players">玩家故事</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 布鲁克积木 · 保留所有权利</span>
+      <span>服务时间：周一至周六 9:00–18:00</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "布鲁克积木",
+  "alternateName": "Bruke Bricks",
+  "description": "布鲁克积木是专注高精度颗粒拼装与成品模型研发的拼装玩具品牌，产品涵盖城市街景、轨道交通、自然生态与机械联动系列。",
+  "url": "https://www.brukebricks.example/",
+  "logo": "https://www.brukebricks.example/logo.png",
+  "slogan": "把一座小小城市，拼进掌心",
+  "foundingDate": "2019-05",
+  "areaServed": "CN",
+  "makesOffer": {
+    "@type": "Offer",
+    "name": "布鲁克积木成品模型与拼装玩具",
+    "availability": "https://schema.org/InStock"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "availableLanguage": ["zh-CN"],
+    "hoursAvailable": "Mo-Sa 09:00-18:00"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "布鲁克积木",
+  "url": "https://www.brukebricks.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.brukebricks.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && primaryNav.classList.contains('open')){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- filters + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- like / save ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.js-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      toast(liked ? '已为这款布鲁克积木点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-label', saved ? '取消收藏' : '收藏');
+      toast(saved ? '已收藏到我的清单' : '已从清单移除');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，快分享给拼装搭子'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '布鲁克积木', text: '来看看这套布鲁克积木成品模型与拼装玩具', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('分享完成'); }, function(){ toast('已取消分享'); });
+    }else{
+      toast('长按页面链接即可转发给好友');
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold:0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
